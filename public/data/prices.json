@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T00:31:53.601Z",
-  "crawlDurationMs": 821,
+  "updatedAt": "2026-11-30T08:51:06.002Z",
+  "crawlDurationMs": 619,
   "refreshMinutes": 15,
   "stats": {
     "totalPoints": 400,
@@ -13,22 +13,22 @@
     {
       "label": "Agri pellet price IN",
       "query": "\"biomass pellet\" OR \"agro residue pellet\" (price OR ₹ OR Rs OR \"per tonne\" OR \"per ton\" OR MT) India",
-      "ok": false
+      "ok": true
     },
     {
       "label": "Paddy straw pellet",
       "query": "\"paddy straw pellet\" OR \"stubble pellet\" (price OR ₹ OR Rs OR \"per tonne\") (Punjab OR Haryana OR India)",
-      "ok": false
+      "ok": true
     },
     {
       "label": "NTPC / co-firing buy",
       "query": "NTPC (\"biomass pellet\" OR \"agro residue\") (price OR benchmark OR \"Rs\" OR ₹ OR procurement)",
-      "ok": false
+      "ok": true
     },
     {
       "label": "Torrefied pellet",
       "query": "\"torrefied\" pellet (price OR ₹ OR Rs OR \"per tonne\") India",
-      "ok": false
+      "ok": true
     },
     {
       "label": "West India bagasse",
@@ -41,24 +41,7 @@
       "ok": true
     }
   ],
-  "errors": [
-    {
-      "label": "Agri pellet price IN · google",
-      "error": "Status code 429"
-    },
-    {
-      "label": "Paddy straw pellet · google",
-      "error": "Status code 429"
-    },
-    {
-      "label": "NTPC / co-firing buy · google",
-      "error": "Status code 429"
-    },
-    {
-      "label": "Torrefied pellet · google",
-      "error": "Status code 429"
-    }
-  ],
+  "errors": [],
   "series": [
     {
       "key": "Wood / sawdust||South India||Export / wood pellet",
