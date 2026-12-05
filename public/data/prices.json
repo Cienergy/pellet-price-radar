@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T13:39:22.062Z",
-  "crawlDurationMs": 718,
+  "updatedAt": "2026-12-05T13:52:43.453Z",
+  "crawlDurationMs": 563,
   "refreshMinutes": 15,
   "stats": {
     "totalPoints": 400,
@@ -13,7 +13,7 @@
     {
       "label": "Agri pellet price IN",
       "query": "\"biomass pellet\" OR \"agro residue pellet\" (price OR ₹ OR Rs OR \"per tonne\" OR \"per ton\" OR MT) India",
-      "ok": false
+      "ok": true
     },
     {
       "label": "Paddy straw pellet",
@@ -38,13 +38,13 @@
     {
       "label": "Mustard / cotton stalk",
       "query": "(\"mustard husk\" OR \"cotton stalk\") pellet (price OR ₹ OR Rs OR \"per tonne\") India",
-      "ok": true
+      "ok": false
     }
   ],
   "errors": [
     {
-      "label": "Agri pellet price IN · bing",
-      "error": "Unquoted attribute value\nLine: 0\nColumn: 42\nChar: h"
+      "label": "Mustard / cotton stalk · google",
+      "error": "Status code 429"
     }
   ],
   "series": [
