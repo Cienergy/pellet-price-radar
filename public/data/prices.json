@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T13:52:43.453Z",
-  "crawlDurationMs": 563,
+  "updatedAt": "2026-12-05T21:31:31.412Z",
+  "crawlDurationMs": 694,
   "refreshMinutes": 15,
   "stats": {
     "totalPoints": 400,
@@ -23,7 +23,7 @@
     {
       "label": "NTPC / co-firing buy",
       "query": "NTPC (\"biomass pellet\" OR \"agro residue\") (price OR benchmark OR \"Rs\" OR ₹ OR procurement)",
-      "ok": true
+      "ok": false
     },
     {
       "label": "Torrefied pellet",
@@ -38,12 +38,12 @@
     {
       "label": "Mustard / cotton stalk",
       "query": "(\"mustard husk\" OR \"cotton stalk\") pellet (price OR ₹ OR Rs OR \"per tonne\") India",
-      "ok": false
+      "ok": true
     }
   ],
   "errors": [
     {
-      "label": "Mustard / cotton stalk · google",
+      "label": "NTPC / co-firing buy · google",
       "error": "Status code 429"
     }
   ],
