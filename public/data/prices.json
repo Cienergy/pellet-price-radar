@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T15:18:49.057Z",
-  "crawlDurationMs": 659,
+  "updatedAt": "2026-12-22T17:30:58.583Z",
+  "crawlDurationMs": 827,
   "refreshMinutes": 15,
   "stats": {
     "totalPoints": 400,
@@ -23,7 +23,7 @@
     {
       "label": "NTPC / co-firing buy",
       "query": "NTPC (\"biomass pellet\" OR \"agro residue\") (price OR benchmark OR \"Rs\" OR ₹ OR procurement)",
-      "ok": true
+      "ok": false
     },
     {
       "label": "Torrefied pellet",
@@ -33,15 +33,28 @@
     {
       "label": "West India bagasse",
       "query": "(bagasse OR \"sugarcane trash\") pellet (price OR ₹ OR Rs) (Maharashtra OR Gujarat OR India)",
-      "ok": true
+      "ok": false
     },
     {
       "label": "Mustard / cotton stalk",
       "query": "(\"mustard husk\" OR \"cotton stalk\") pellet (price OR ₹ OR Rs OR \"per tonne\") India",
-      "ok": true
+      "ok": false
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "label": "NTPC / co-firing buy · google",
+      "error": "Status code 429"
+    },
+    {
+      "label": "West India bagasse · google",
+      "error": "Status code 429"
+    },
+    {
+      "label": "Mustard / cotton stalk · google",
+      "error": "Status code 429"
+    }
+  ],
   "series": [
     {
       "key": "Wood / sawdust||South India||Export / wood pellet",
