@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T21:54:48.629Z",
-  "crawlDurationMs": 798,
+  "updatedAt": "2026-12-24T00:54:34.625Z",
+  "crawlDurationMs": 552,
   "refreshMinutes": 15,
   "stats": {
-    "totalPoints": 400,
+    "totalPoints": 409,
     "seriesCount": 9,
     "marketSignals": 0,
     "newThisCrawl": 0,
-    "avgPrice": 6866
+    "avgPrice": 6875
   },
   "sources": [
     {
@@ -444,11 +444,20 @@
           "title": "Wood / sawdust · South India · indicative",
           "url": "",
           "id": "0e6a3af690a5f39f"
+        },
+        {
+          "ts": "2026-12-24T00:54:34.622Z",
+          "priceInrPerMt": 11068,
+          "kind": "benchmark",
+          "sourceLabel": "Screening benchmark",
+          "title": "Wood / sawdust · South India · indicative",
+          "url": "",
+          "id": "2edbd5c77d2dff0a"
         }
       ],
-      "latestPrice": 11051,
-      "changePct": 0.5001818843215715,
-      "sampleCount": 44
+      "latestPrice": 11068,
+      "changePct": 0.15383223237716043,
+      "sampleCount": 45
     },
     {
       "key": "Torrefied / densified||All India||Torrefied pellet",
@@ -851,11 +860,20 @@
           "title": "Torrefied / densified · All India · indicative",
           "url": "",
           "id": "51a87b51224318c5"
+        },
+        {
+          "ts": "2026-12-24T00:54:34.622Z",
+          "priceInrPerMt": 9210,
+          "kind": "benchmark",
+          "sourceLabel": "Screening benchmark",
+          "title": "Torrefied / densified · All India · indicative",
+          "url": "",
+          "id": "139e142ea23b0be7"
         }
       ],
-      "latestPrice": 9074,
-      "changePct": -1.4873520790359354,
-      "sampleCount": 44
+      "latestPrice": 9210,
+      "changePct": 1.4987877452060834,
+      "sampleCount": 45
     },
     {
       "key": "Mixed agri residue||All India||Industrial / co-firing grade",
@@ -1258,11 +1276,20 @@
           "title": "Mixed agri residue · All India · indicative",
           "url": "",
           "id": "6fb7967da62c7ce2"
+        },
+        {
+          "ts": "2026-12-24T00:54:34.622Z",
+          "priceInrPerMt": 6460,
+          "kind": "benchmark",
+          "sourceLabel": "Screening benchmark",
+          "title": "Mixed agri residue · All India · indicative",
+          "url": "",
+          "id": "04d9c03cd6e4547e"
         }
       ],
-      "latestPrice": 6548,
-      "changePct": -0.015269506794930523,
-      "sampleCount": 44
+      "latestPrice": 6460,
+      "changePct": -1.3439218081857056,
+      "sampleCount": 45
     },
     {
       "key": "Mustard husk||North India||Non-torrefied agri pellet",
@@ -1674,11 +1701,20 @@
           "title": "Mustard husk · North India · indicative",
           "url": "",
           "id": "5282f39303a34224"
+        },
+        {
+          "ts": "2026-12-24T00:54:34.622Z",
+          "priceInrPerMt": 6393,
+          "kind": "benchmark",
+          "sourceLabel": "Screening benchmark",
+          "title": "Mustard husk · North India · indicative",
+          "url": "",
+          "id": "35e20d0804b10a9f"
         }
       ],
-      "latestPrice": 6427,
-      "changePct": -0.35658914728682173,
-      "sampleCount": 45
+      "latestPrice": 6393,
+      "changePct": -0.5290182044499767,
+      "sampleCount": 46
     },
     {
       "key": "Paddy straw||Punjab / Haryana||Non-torrefied agri pellet",
@@ -2090,11 +2126,20 @@
           "title": "Paddy straw · Punjab / Haryana · indicative",
           "url": "",
           "id": "19f8853a70ac5ed1"
+        },
+        {
+          "ts": "2026-12-24T00:54:34.622Z",
+          "priceInrPerMt": 6217,
+          "kind": "benchmark",
+          "sourceLabel": "Screening benchmark",
+          "title": "Paddy straw · Punjab / Haryana · indicative",
+          "url": "",
+          "id": "49448b042a8cc808"
         }
       ],
-      "latestPrice": 6236,
-      "changePct": -0.04808462894694662,
-      "sampleCount": 45
+      "latestPrice": 6217,
+      "changePct": -0.30468248877485565,
+      "sampleCount": 46
     },
     {
       "key": "Cotton stalk||West India||Non-torrefied agri pellet",
@@ -2497,11 +2542,20 @@
           "title": "Cotton stalk · West India · indicative",
           "url": "",
           "id": "b49cf3f3bd3a07f5"
+        },
+        {
+          "ts": "2026-12-24T00:54:34.622Z",
+          "priceInrPerMt": 6049,
+          "kind": "benchmark",
+          "sourceLabel": "Screening benchmark",
+          "title": "Cotton stalk · West India · indicative",
+          "url": "",
+          "id": "26aca95e8dc26135"
         }
       ],
-      "latestPrice": 6005,
-      "changePct": 0.7212344850721235,
-      "sampleCount": 44
+      "latestPrice": 6049,
+      "changePct": 0.7327227310574521,
+      "sampleCount": 45
     },
     {
       "key": "Wheat straw||North India||Non-torrefied agri pellet",
@@ -2913,11 +2967,20 @@
           "title": "Wheat straw · North India · indicative",
           "url": "",
           "id": "1f7b8b20ee6b511b"
+        },
+        {
+          "ts": "2026-12-24T00:54:34.622Z",
+          "priceInrPerMt": 5826,
+          "kind": "benchmark",
+          "sourceLabel": "Screening benchmark",
+          "title": "Wheat straw · North India · indicative",
+          "url": "",
+          "id": "3fe827375b663fc8"
         }
       ],
-      "latestPrice": 5746,
-      "changePct": -0.1043115438108484,
-      "sampleCount": 45
+      "latestPrice": 5826,
+      "changePct": 1.392272885485555,
+      "sampleCount": 46
     },
     {
       "key": "Sugarcane trash / bagasse||Maharashtra / Gujarat||Non-torrefied agri pellet",
@@ -3329,11 +3392,20 @@
           "title": "Sugarcane trash / bagasse · Maharashtra / Gujarat · indicative",
           "url": "",
           "id": "350cc9fb89373981"
+        },
+        {
+          "ts": "2026-12-24T00:54:34.622Z",
+          "priceInrPerMt": 5495,
+          "kind": "benchmark",
+          "sourceLabel": "Screening benchmark",
+          "title": "Sugarcane trash / bagasse · Maharashtra / Gujarat · indicative",
+          "url": "",
+          "id": "746f068dbaf7656d"
         }
       ],
-      "latestPrice": 5471,
-      "changePct": -0.3279285844416105,
-      "sampleCount": 45
+      "latestPrice": 5495,
+      "changePct": 0.4386766587461159,
+      "sampleCount": 46
     },
     {
       "key": "Rice husk||East India||Non-torrefied agri pellet",
@@ -3736,14 +3808,149 @@
           "title": "Rice husk · East India · indicative",
           "url": "",
           "id": "ee098c48720ebc18"
+        },
+        {
+          "ts": "2026-12-24T00:54:34.622Z",
+          "priceInrPerMt": 5156,
+          "kind": "benchmark",
+          "sourceLabel": "Screening benchmark",
+          "title": "Rice husk · East India · indicative",
+          "url": "",
+          "id": "4a2836933ec79479"
         }
       ],
-      "latestPrice": 5234,
-      "changePct": 0.36433365292425696,
-      "sampleCount": 44
+      "latestPrice": 5156,
+      "changePct": -1.4902560183416125,
+      "sampleCount": 45
     }
   ],
   "points": [
+    {
+      "id": "49448b042a8cc808",
+      "ts": "2026-12-24T00:54:34.622Z",
+      "discoveredAt": "2026-12-24T00:54:34.622Z",
+      "priceInrPerMt": 6217,
+      "feedstock": "Paddy straw",
+      "region": "Punjab / Haryana",
+      "grade": "Non-torrefied agri pellet",
+      "source": "benchmark",
+      "sourceLabel": "Screening benchmark",
+      "title": "Paddy straw · Punjab / Haryana · indicative",
+      "url": "",
+      "kind": "benchmark"
+    },
+    {
+      "id": "3fe827375b663fc8",
+      "ts": "2026-12-24T00:54:34.622Z",
+      "discoveredAt": "2026-12-24T00:54:34.622Z",
+      "priceInrPerMt": 5826,
+      "feedstock": "Wheat straw",
+      "region": "North India",
+      "grade": "Non-torrefied agri pellet",
+      "source": "benchmark",
+      "sourceLabel": "Screening benchmark",
+      "title": "Wheat straw · North India · indicative",
+      "url": "",
+      "kind": "benchmark"
+    },
+    {
+      "id": "746f068dbaf7656d",
+      "ts": "2026-12-24T00:54:34.622Z",
+      "discoveredAt": "2026-12-24T00:54:34.622Z",
+      "priceInrPerMt": 5495,
+      "feedstock": "Sugarcane trash / bagasse",
+      "region": "Maharashtra / Gujarat",
+      "grade": "Non-torrefied agri pellet",
+      "source": "benchmark",
+      "sourceLabel": "Screening benchmark",
+      "title": "Sugarcane trash / bagasse · Maharashtra / Gujarat · indicative",
+      "url": "",
+      "kind": "benchmark"
+    },
+    {
+      "id": "35e20d0804b10a9f",
+      "ts": "2026-12-24T00:54:34.622Z",
+      "discoveredAt": "2026-12-24T00:54:34.622Z",
+      "priceInrPerMt": 6393,
+      "feedstock": "Mustard husk",
+      "region": "North India",
+      "grade": "Non-torrefied agri pellet",
+      "source": "benchmark",
+      "sourceLabel": "Screening benchmark",
+      "title": "Mustard husk · North India · indicative",
+      "url": "",
+      "kind": "benchmark"
+    },
+    {
+      "id": "26aca95e8dc26135",
+      "ts": "2026-12-24T00:54:34.622Z",
+      "discoveredAt": "2026-12-24T00:54:34.622Z",
+      "priceInrPerMt": 6049,
+      "feedstock": "Cotton stalk",
+      "region": "West India",
+      "grade": "Non-torrefied agri pellet",
+      "source": "benchmark",
+      "sourceLabel": "Screening benchmark",
+      "title": "Cotton stalk · West India · indicative",
+      "url": "",
+      "kind": "benchmark"
+    },
+    {
+      "id": "4a2836933ec79479",
+      "ts": "2026-12-24T00:54:34.622Z",
+      "discoveredAt": "2026-12-24T00:54:34.622Z",
+      "priceInrPerMt": 5156,
+      "feedstock": "Rice husk",
+      "region": "East India",
+      "grade": "Non-torrefied agri pellet",
+      "source": "benchmark",
+      "sourceLabel": "Screening benchmark",
+      "title": "Rice husk · East India · indicative",
+      "url": "",
+      "kind": "benchmark"
+    },
+    {
+      "id": "04d9c03cd6e4547e",
+      "ts": "2026-12-24T00:54:34.622Z",
+      "discoveredAt": "2026-12-24T00:54:34.622Z",
+      "priceInrPerMt": 6460,
+      "feedstock": "Mixed agri residue",
+      "region": "All India",
+      "grade": "Industrial / co-firing grade",
+      "source": "benchmark",
+      "sourceLabel": "Screening benchmark",
+      "title": "Mixed agri residue · All India · indicative",
+      "url": "",
+      "kind": "benchmark"
+    },
+    {
+      "id": "139e142ea23b0be7",
+      "ts": "2026-12-24T00:54:34.622Z",
+      "discoveredAt": "2026-12-24T00:54:34.622Z",
+      "priceInrPerMt": 9210,
+      "feedstock": "Torrefied / densified",
+      "region": "All India",
+      "grade": "Torrefied pellet",
+      "source": "benchmark",
+      "sourceLabel": "Screening benchmark",
+      "title": "Torrefied / densified · All India · indicative",
+      "url": "",
+      "kind": "benchmark"
+    },
+    {
+      "id": "2edbd5c77d2dff0a",
+      "ts": "2026-12-24T00:54:34.622Z",
+      "discoveredAt": "2026-12-24T00:54:34.622Z",
+      "priceInrPerMt": 11068,
+      "feedstock": "Wood / sawdust",
+      "region": "South India",
+      "grade": "Export / wood pellet",
+      "source": "benchmark",
+      "sourceLabel": "Screening benchmark",
+      "title": "Wood / sawdust · South India · indicative",
+      "url": "",
+      "kind": "benchmark"
+    },
     {
       "id": "19f8853a70ac5ed1",
       "ts": "2026-12-23T01:13:15.610Z",
@@ -9209,132 +9416,6 @@
       "ts": "2026-11-10T03:29:54.137Z",
       "discoveredAt": "2026-11-10T03:29:54.137Z",
       "priceInrPerMt": 6479,
-      "feedstock": "Mustard husk",
-      "region": "North India",
-      "grade": "Non-torrefied agri pellet",
-      "source": "benchmark",
-      "sourceLabel": "Screening benchmark",
-      "title": "Mustard husk · North India · indicative",
-      "url": "",
-      "kind": "benchmark"
-    },
-    {
-      "id": "225b16d2dfbefbfe",
-      "ts": "2026-11-10T03:29:54.137Z",
-      "discoveredAt": "2026-11-10T03:29:54.137Z",
-      "priceInrPerMt": 5996,
-      "feedstock": "Cotton stalk",
-      "region": "West India",
-      "grade": "Non-torrefied agri pellet",
-      "source": "benchmark",
-      "sourceLabel": "Screening benchmark",
-      "title": "Cotton stalk · West India · indicative",
-      "url": "",
-      "kind": "benchmark"
-    },
-    {
-      "id": "69cbf46550dd76b4",
-      "ts": "2026-11-10T03:29:54.137Z",
-      "discoveredAt": "2026-11-10T03:29:54.137Z",
-      "priceInrPerMt": 5227,
-      "feedstock": "Rice husk",
-      "region": "East India",
-      "grade": "Non-torrefied agri pellet",
-      "source": "benchmark",
-      "sourceLabel": "Screening benchmark",
-      "title": "Rice husk · East India · indicative",
-      "url": "",
-      "kind": "benchmark"
-    },
-    {
-      "id": "c6fe4b45eec890ef",
-      "ts": "2026-11-10T03:29:54.137Z",
-      "discoveredAt": "2026-11-10T03:29:54.137Z",
-      "priceInrPerMt": 6583,
-      "feedstock": "Mixed agri residue",
-      "region": "All India",
-      "grade": "Industrial / co-firing grade",
-      "source": "benchmark",
-      "sourceLabel": "Screening benchmark",
-      "title": "Mixed agri residue · All India · indicative",
-      "url": "",
-      "kind": "benchmark"
-    },
-    {
-      "id": "a6c37fd218d016f5",
-      "ts": "2026-11-10T03:29:54.137Z",
-      "discoveredAt": "2026-11-10T03:29:54.137Z",
-      "priceInrPerMt": 9181,
-      "feedstock": "Torrefied / densified",
-      "region": "All India",
-      "grade": "Torrefied pellet",
-      "source": "benchmark",
-      "sourceLabel": "Screening benchmark",
-      "title": "Torrefied / densified · All India · indicative",
-      "url": "",
-      "kind": "benchmark"
-    },
-    {
-      "id": "533b17a801ef2ae8",
-      "ts": "2026-11-10T03:29:54.137Z",
-      "discoveredAt": "2026-11-10T03:29:54.137Z",
-      "priceInrPerMt": 11071,
-      "feedstock": "Wood / sawdust",
-      "region": "South India",
-      "grade": "Export / wood pellet",
-      "source": "benchmark",
-      "sourceLabel": "Screening benchmark",
-      "title": "Wood / sawdust · South India · indicative",
-      "url": "",
-      "kind": "benchmark"
-    },
-    {
-      "id": "791348746ae675ca",
-      "ts": "2026-11-09T02:45:50.673Z",
-      "discoveredAt": "2026-11-09T02:45:50.673Z",
-      "priceInrPerMt": 6202,
-      "feedstock": "Paddy straw",
-      "region": "Punjab / Haryana",
-      "grade": "Non-torrefied agri pellet",
-      "source": "benchmark",
-      "sourceLabel": "Screening benchmark",
-      "title": "Paddy straw · Punjab / Haryana · indicative",
-      "url": "",
-      "kind": "benchmark"
-    },
-    {
-      "id": "5676ca7ac66aebe6",
-      "ts": "2026-11-09T02:45:50.673Z",
-      "discoveredAt": "2026-11-09T02:45:50.673Z",
-      "priceInrPerMt": 5763,
-      "feedstock": "Wheat straw",
-      "region": "North India",
-      "grade": "Non-torrefied agri pellet",
-      "source": "benchmark",
-      "sourceLabel": "Screening benchmark",
-      "title": "Wheat straw · North India · indicative",
-      "url": "",
-      "kind": "benchmark"
-    },
-    {
-      "id": "374a105a903be6df",
-      "ts": "2026-11-09T02:45:50.673Z",
-      "discoveredAt": "2026-11-09T02:45:50.673Z",
-      "priceInrPerMt": 5509,
-      "feedstock": "Sugarcane trash / bagasse",
-      "region": "Maharashtra / Gujarat",
-      "grade": "Non-torrefied agri pellet",
-      "source": "benchmark",
-      "sourceLabel": "Screening benchmark",
-      "title": "Sugarcane trash / bagasse · Maharashtra / Gujarat · indicative",
-      "url": "",
-      "kind": "benchmark"
-    },
-    {
-      "id": "3391b6720fe547e4",
-      "ts": "2026-11-09T02:45:50.673Z",
-      "discoveredAt": "2026-11-09T02:45:50.673Z",
-      "priceInrPerMt": 6413,
       "feedstock": "Mustard husk",
       "region": "North India",
       "grade": "Non-torrefied agri pellet",
