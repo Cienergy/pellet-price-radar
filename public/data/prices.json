@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T21:01:33.490Z",
-  "crawlDurationMs": 737,
+  "updatedAt": "2026-12-27T22:52:30.571Z",
+  "crawlDurationMs": 646,
   "refreshMinutes": 15,
   "stats": {
     "totalPoints": 400,
@@ -13,7 +13,7 @@
     {
       "label": "Agri pellet price IN",
       "query": "\"biomass pellet\" OR \"agro residue pellet\" (price OR ₹ OR Rs OR \"per tonne\" OR \"per ton\" OR MT) India",
-      "ok": false
+      "ok": true
     },
     {
       "label": "Paddy straw pellet",
@@ -38,19 +38,10 @@
     {
       "label": "Mustard / cotton stalk",
       "query": "(\"mustard husk\" OR \"cotton stalk\") pellet (price OR ₹ OR Rs OR \"per tonne\") India",
-      "ok": false
+      "ok": true
     }
   ],
-  "errors": [
-    {
-      "label": "Agri pellet price IN · google",
-      "error": "Status code 429"
-    },
-    {
-      "label": "Mustard / cotton stalk · google",
-      "error": "Status code 429"
-    }
-  ],
+  "errors": [],
   "series": [
     {
       "key": "Wood / sawdust||South India||Export / wood pellet",
