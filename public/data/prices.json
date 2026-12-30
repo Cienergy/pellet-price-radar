@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T15:31:42.435Z",
-  "crawlDurationMs": 568,
+  "updatedAt": "2026-12-30T18:35:19.642Z",
+  "crawlDurationMs": 712,
   "refreshMinutes": 15,
   "stats": {
     "totalPoints": 400,
@@ -23,12 +23,12 @@
     {
       "label": "NTPC / co-firing buy",
       "query": "NTPC (\"biomass pellet\" OR \"agro residue\") (price OR benchmark OR \"Rs\" OR ₹ OR procurement)",
-      "ok": false
+      "ok": true
     },
     {
       "label": "Torrefied pellet",
       "query": "\"torrefied\" pellet (price OR ₹ OR Rs OR \"per tonne\") India",
-      "ok": true
+      "ok": false
     },
     {
       "label": "West India bagasse",
@@ -43,8 +43,8 @@
   ],
   "errors": [
     {
-      "label": "NTPC / co-firing buy · google",
-      "error": "Status code 429"
+      "label": "Torrefied pellet · bing",
+      "error": "Unquoted attribute value\nLine: 0\nColumn: 42\nChar: h"
     }
   ],
   "series": [
