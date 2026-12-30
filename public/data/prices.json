@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T18:35:19.642Z",
-  "crawlDurationMs": 712,
+  "updatedAt": "2026-12-30T21:35:38.268Z",
+  "crawlDurationMs": 667,
   "refreshMinutes": 15,
   "stats": {
     "totalPoints": 400,
@@ -28,7 +28,7 @@
     {
       "label": "Torrefied pellet",
       "query": "\"torrefied\" pellet (price OR ₹ OR Rs OR \"per tonne\") India",
-      "ok": false
+      "ok": true
     },
     {
       "label": "West India bagasse",
@@ -41,12 +41,7 @@
       "ok": true
     }
   ],
-  "errors": [
-    {
-      "label": "Torrefied pellet · bing",
-      "error": "Unquoted attribute value\nLine: 0\nColumn: 42\nChar: h"
-    }
-  ],
+  "errors": [],
   "series": [
     {
       "key": "Wood / sawdust||South India||Export / wood pellet",
