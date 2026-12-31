@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T06:06:16.867Z",
-  "crawlDurationMs": 612,
+  "updatedAt": "2026-12-31T09:12:51.613Z",
+  "crawlDurationMs": 803,
   "refreshMinutes": 15,
   "stats": {
     "totalPoints": 400,
@@ -38,13 +38,17 @@
     {
       "label": "Mustard / cotton stalk",
       "query": "(\"mustard husk\" OR \"cotton stalk\") pellet (price OR ₹ OR Rs OR \"per tonne\") India",
-      "ok": true
+      "ok": false
     }
   ],
   "errors": [
     {
-      "label": "Torrefied pellet · google",
-      "error": "Status code 429"
+      "label": "Torrefied pellet · bing",
+      "error": "Unquoted attribute value\nLine: 0\nColumn: 42\nChar: h"
+    },
+    {
+      "label": "Mustard / cotton stalk · bing",
+      "error": "Unquoted attribute value\nLine: 0\nColumn: 42\nChar: h"
     }
   ],
   "series": [
